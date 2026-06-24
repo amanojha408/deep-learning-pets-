@@ -1,22 +1,14 @@
 # Setup Instructions for Deep Learning Pets
 
 ## Python Version Requirement
-This project requires **Python 3.7 - 3.10** because TensorFlow 2.13.0 is not yet compatible with Python 3.11+
+Use **Python 3.11** for this repository.
 
-## Installation Steps
+## Installation Steps (Windows)
 
-### Option 1: Using Python 3.10 (Recommended)
-1. Download Python 3.10 from https://www.python.org/downloads/release/python-3100/
-2. During installation, check "Add Python to PATH"
-3. Run:
 ```bash
-py -3.10 -m pip install -r requirements.txt
-```
-
-### Option 2: Using Conda (Easier)
-```bash
-conda create -n deep-learning-pets python=3.10
-conda activate deep-learning-pets
+py -3.11 -m venv .venv311
+.venv311\Scripts\activate
+python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
@@ -26,7 +18,7 @@ pip install -r requirements.txt
 python app.py
 ```
 
-Then open your browser to `http://localhost:5000`
+Then open your browser to `http://127.0.0.1:5000`
 
 ## Upload an Image
 1. Go to the home page
